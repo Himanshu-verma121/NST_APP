@@ -87,7 +87,6 @@ def index():
     error = None
     
     if form.validate_on_submit():
-        if form.validate_on_submit():
     
             if form.content.data and form.content.data.filename:
 
