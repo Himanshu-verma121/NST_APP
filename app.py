@@ -32,9 +32,9 @@ class UploadForm(FlaskForm):
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-encoder = VGGEncoder('C:/Users/hv371/AI_ML_DL_2026/Major Projects/NST_CODE/vgg_normalised.pth').to(device)
+encoder = VGGEncoder("vgg_normalised.pth").to(device)
 decoder = Decoder().to(device)
-decoder.load_state_dict(torch.load('C:/Users/hv371/AI_ML_DL_2026/Major Projects/NST_CODE/experiment/test_run/decoder_2.pth'))
+decoder.load_state_dict(torch.load("experiment/test_run/decoder_2.pth", map_location=device))
 
 encoder.eval()
 decoder.eval()
