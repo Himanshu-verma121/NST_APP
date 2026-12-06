@@ -18,18 +18,11 @@
 
 [Open Neural Style Transfer](https://nst-app-1.onrender.com/#)
 
-## Demo & Screenshots
+## Screenshots
 
-The live application is available above. Screenshots can be added to `docs/images/` using the filenames below.
+To add screenshots, open this README on GitHub and click the pencil (**Edit**) button. Drag and drop your screenshots directly into this section. GitHub will upload each image and insert its Markdown link automatically.
 
-| Screen | Screenshot file |
-|---|---|
-| App Home | `docs/images/app-home.png` |
-| Content And Style Upload | `docs/images/content-and-style-upload.png` |
-| Stylized Output | `docs/images/stylized-output.png` |
-| Style Strength Control | `docs/images/style-strength-control.png` |
-
-> **Screenshot setup:** Create the `docs/images/` folder if it does not exist, add the screenshots using these exact filenames, and then embed them here with Markdown image links. No screenshot image files are currently present in this repository's tracked image assets for this demo section.
+<!-- Drag and drop Neural Style Transfer screenshots below this line. -->
 
 ## Overview
 
