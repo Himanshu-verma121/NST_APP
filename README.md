@@ -20,9 +20,11 @@
 
 ## Screenshots
 
-To add screenshots, open this README on GitHub and click the pencil (**Edit**) button. Drag and drop your screenshots directly into this section. GitHub will upload each image and insert its Markdown link automatically.
+<img width="1794" height="942" alt="Screenshot 2026-12-02 001207" src="https://github.com/user-attachments/assets/1dfaaaed-8080-46f8-8240-bae1469ed0f3" />
+<img width="1585" height="726" alt="Screenshot 2026-12-02 001225" src="https://github.com/user-attachments/assets/55958d54-3f41-4ff2-946c-872beae1e5af" />
+<img width="1666" height="613" alt="Screenshot 2026-12-02 001241" src="https://github.com/user-attachments/assets/4d0ba328-033a-4b83-afdb-3128a91228b9" />
+<img width="1864" height="853" alt="Screenshot 2026-12-02 001301" src="https://github.com/user-attachments/assets/45ae4f67-0c46-4903-9a3c-79e4c7315dc3" />
 
-<!-- Drag and drop Neural Style Transfer screenshots below this line. -->
 
 ## Overview
 
