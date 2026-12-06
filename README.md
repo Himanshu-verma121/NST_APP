@@ -18,6 +18,19 @@
 
 [Open Neural Style Transfer](https://nst-app-1.onrender.com/#)
 
+## Demo & Screenshots
+
+The live application is available above. Screenshots can be added to `docs/images/` using the filenames below.
+
+| Screen | Screenshot file |
+|---|---|
+| App Home | `docs/images/app-home.png` |
+| Content And Style Upload | `docs/images/content-and-style-upload.png` |
+| Stylized Output | `docs/images/stylized-output.png` |
+| Style Strength Control | `docs/images/style-strength-control.png` |
+
+> **Screenshot setup:** Create the `docs/images/` folder if it does not exist, add the screenshots using these exact filenames, and then embed them here with Markdown image links. No screenshot image files are currently present in this repository's tracked image assets for this demo section.
+
 ## Overview
 
 Neural Style Transfer (NST) combines the content of one image with the artistic appearance of another. This project implements an **AdaIN-based style transfer pipeline** and provides a web interface for uploading images and controlling the strength of the style.
